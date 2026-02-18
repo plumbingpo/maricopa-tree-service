@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maricopatreeservice.com/sitemap.xml
